@@ -1,0 +1,25 @@
+# Şəxsi media və iş faylları (GitHub-a getmir)
+input/*
+references/*
+research/*
+plan/*
+review/*
+output/*
+work/*
+assets/music/*
+assets/fonts/*
+/style-copy/
+!**/.gitkeep
+!references/links.example.txt
+
+# Quraşdırma ilə yaranan fayllar
+.claude/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# Sistem
+.DS_Store
+*.log
+.env
